@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <title>My Life's Journey</title>
+</head>
+<body>
+
+  <div class="header">
+    <h2>My Life's Journey</h2>
+  </div>
+
+  <main class="content-wrapper">
+    <div class="row">
+      <div class="leftcolumn">
+        <div class="card">
+          <h2>Foundation's Week</h2>
+          <h5>Lakad Matatag, February 24, 2025</h5>
+          <div><img src="foundation.jpg" style="height:700px; width:100%;"></div>
+          <p>During Foundation Week, I had an amazing time walking around the campus with friends, enjoying the festive atmosphere. We watched exciting basketball games together. It was a week filled with fun, bonding, and unforgettable memories with the people who make school life more enjoyable.</p>
+        </div>
+
+        <div class="card">
+          <h2>Swimming Day</h2>
+          <h5>Friends Celebration, January 18, 2025</h5>
+          <div><img src="swimming.jpg" style="height:700px; width:100%;"></div>
+          <p>A refreshing and relaxing day by the pool with classmates. Sharing laughs and splashes was the perfect way to unwind from studies.</p>
+        </div>
+      </div>
+
+      <div class="rightcolumn">
+        <div class="card">
+          <h2>About Me</h2>
+          <div class="center-img">
+            <img src="profile.webp" alt="Profile Picture">
+          </div>
+          <p>Hi, I'm John Kerby V. Menor, BSIT student at PHINMA Saint Jude College Manila. I'm a passionate gamer and music lover who finds creativity in every beat and challenge. When I’m not exploring virtual worlds or vibing to my favorite tracks, I dive into programming — turning ideas into code and solving problems with logic. Whether it's building software or climbing ranks in a game, I’m all about learning, leveling up, and enjoying the process.</p>
+        </div>
+
+        <div class="card">
+          <h3>Random Pics</h3>
+          <div class="random-pics">
+            <img src="1.jpg" alt="Pic 1" onclick="openLightbox(this)">
+            <img src="2.jpg" alt="Pic 2" onclick="openLightbox(this)">
+            <img src="3.jpg" alt="Pic 3" onclick="openLightbox(this)">
+            <img src="4.jpg" alt="Pic 4" onclick="openLightbox(this)">
+            <img src="5.jpg" alt="Pic 5" onclick="openLightbox(this)">
+            <img src="6.jpg" alt="Pic 6" onclick="openLightbox(this)">
+          </div>
+        </div>
+
+        <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+          <span class="close">&times;</span>
+          <img class="lightbox-content" id="lightbox-img">
+        </div>
+
+        <div class="card">
+          <h3>Follow Me<br/></h3>
+          <p>
+            <a href="https://facebook.com/MenorKerby" target="_blank" class="social-link">
+              <i class="fab fa-facebook"></i> facebook.com/MenorKerby
+            </a><br>
+            <a href="mailto:menorkerby@gmail.com" class="social-link">
+              <i class="fas fa-envelope"></i> menorkerby@gmail.com
+            </a><br>
+            <a href="https://instagram.com/wtjsgjxyjzg" target="_blank" class="social-link">
+              <i class="fab fa-instagram"></i> instagram.com/wtjsgjxyjzg
+            </a><br>
+            <a href="https://github.com/menorkerby" target="_blank" class="social-link">
+              <i class="fab fa-github"></i> github.com/menorkerby
+            </a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div class="footer">
+    <p>&copy; 2025 John Kerby V. Menor. All rights reserved.</p>
+    <p>I LOVE YOU 3000</p>
+    <span>PHINMA Saint Jude College - BSIT</span>
+  </div>
+
+  <script>
+    function openLightbox(img) {
+      document.getElementById("lightbox").style.display = "block";
+      document.getElementById("lightbox-img").src = img.src;
+    }
+
+    function closeLightbox() {
+      document.getElementById("lightbox").style.display = "none";
+    }
+  </script>
+</body>
+</html>
